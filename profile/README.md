@@ -6,7 +6,7 @@
 
 # VELVE
 
-### Reimagining how modern teams build, ship, and scale — thoughtfully engineered and proudly European
+### Reimagining how Europe deploys — one region at a time, giving users their data back
 
 <br>
 

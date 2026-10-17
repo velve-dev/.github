@@ -6,7 +6,11 @@
 
 # VELVE
 
-### Reimagining how Europe deploys — one region at a time, giving users their data back
+### Security without shortcuts. Deploys as simple as a git push. 
+#### App, database and storage in one platform. Pre-launch, building in public.
+<br>
+
+Reimagining how Europe deploys — one region at a time, giving users their data back
 
 <br>
 

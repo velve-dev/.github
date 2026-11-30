@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/velve-dev/velve-dev/main/velve-mark-accent-transparent-8192.png" width="110" alt="Velve">
+<img src="https://raw.githubusercontent.com/velve-dev/velve-dev/main/velve-mark-accent-transparent-8192.png" width="150" alt="Velve">
 
 # Velve
 

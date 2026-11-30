@@ -1,66 +1,52 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/velve-dev/velve-dev/main/velve-mark-accent-transparent-8192.png" width="150" alt="Velve">
+<img src="https://raw.githubusercontent.com/velve-dev/velve-dev/main/velve-mark-accent-transparent-8192.png" width="96" alt="Velve">
 
-<br>
+# Velve
 
-# VELVE
+**Security without shortcuts. Deploys as simple as a git push.**
 
-### Security without shortcuts. Deploys as simple as a git push. 
-#### App, database and storage in one platform. Pre-launch, building in public.
-<br>
-
-Reimagining how Europe deploys — one region at a time, giving users their data back
-
-<br>
-
-[![Status](https://img.shields.io/badge/status-in%20development-7B5CFF?style=for-the-badge)](https://github.com/)
-[![Made in Europe](https://img.shields.io/badge/made%20in-Europe-0B0A10?style=for-the-badge)](https://github.com/)
-[![License](https://img.shields.io/badge/license-Source%20Available-8E88A8?style=for-the-badge)](./LICENSE)
-
-<br>
-
-[![GitHub stars](https://img.shields.io/github/stars/velve?style=social)](https://github.com/velve)
-[![Follow](https://img.shields.io/github/followers/velve?style=social)](https://github.com/velve)
+[velve.dev](https://velve.dev)
 
 </div>
 
-<br>
-
 ---
 
-<br>
+Hey. We're building Velve: one place for your app, your database and your storage, hosted in Europe. You connect a repository, you push, it runs. That part should feel boring. The interesting part is underneath, where we decide who can see your data and where it actually lives.
 
-## The mission
+We're not there yet. Velve isn't a company yet: right now it's research and development, built in the open, and the launch comes when it's ready.
 
-Software built in Europe still runs on ground that isn't ours — owned elsewhere, governed elsewhere, answerable elsewhere.
+## Built in the open
 
-We think that's the wrong default.
+Our rule is simple: **if it runs in production, its code is public.** At the latest on the day it goes live, often much earlier.
 
-So we're making deployment in Europe so embarrassingly easy that choosing it becomes the obvious thing to do — not the principled one.
+We want to be as transparent as we can without putting the service at risk. Code, architecture, decisions, mistakes and what we learned from them all go public. The only things we keep to ourselves are internal numbers, and the secrets and configuration that keep the service safe to run.
 
-**Velve exists to change what "default" means.**
+If you can't read how something handles your data, you have to take someone's word for it. We'd rather you didn't have to.
 
-<br>
+## What's here
 
-## Status
+| | |
+|---|---|
+| **[velve-auth](https://github.com/velve-dev/velve-auth)** | The sign-in behind Velve: an authentication library for TypeScript and PostgreSQL, on npm as [`@velve/auth`](https://www.npmjs.com/package/@velve/auth). Your users stay in your own database. |
+| **[velve-waitlist](https://github.com/velve-dev/velve-waitlist)** | The page at [velve.dev](https://velve.dev). Double opt-in, no cookies, no database. Small, but it already follows the same rules as everything else. |
 
-> 🚧 **In active development.**
-> Nothing to install yet — that's on purpose.
-> Watch along if you'd like to be here early.
+## What's underneath
 
-<br>
+Velve is being built on [Caprock](https://github.com/Caprock-OS), a capability-based microkernel by [Simon Vitzethum](https://github.com/SimonVitzethum). It's research-grade today and not in production yet. When it is, you'll be able to read every line of it here, like everything else.
+
+## Licenses
+
+Every repository carries its own license, and we pick it per project rather than once for everything. A library you build on gets a permissive one, so you can use it without asking us. The license file in each repository is the one that counts.
+
+## Work with us
+
+We're open to support and feedback of any size, from a typo to a design review. And we're always looking for people who want to build this with us for the long run. If that sounds like you, write to [hello@velve.dev](mailto:hello@velve.dev) and tell us what you'd like to work on.
+
+Security issues go through the private reporting in each repository's `SECURITY.md`.
 
 ---
 
 <div align="center">
-
-<br>
-
-### Fast. Private. Yours.
-
-<sub>**Built in Germany. Hosted in Europe.**</sub>
-
-<sub>A product by <a href="https://levo-studio.com">Levo Studio</a></sub>
-
+<sub>Built in Germany. Hosted in Europe. A product by <a href="https://levo-studio.com">Levo Studio</a> · <a href="https://velve.dev/imprint">Imprint</a></sub>
 </div>

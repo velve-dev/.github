@@ -4,7 +4,7 @@
 
 # Velve
 
-**Security without shortcuts. Deploys as simple as a git push.**
+**Hosting you can check, not just trust. Deploys as simple as a git push.**
 
 [velve.dev](https://velve.dev)
 

@@ -28,8 +28,8 @@ If you can't read how something handles your data, you have to take someone's wo
 
 | | |
 |---|---|
-| **[velve-auth](https://github.com/velve-dev/velve-auth)** | The sign-in behind Velve: an authentication library for TypeScript and PostgreSQL, on npm as [`@velve/auth`](https://www.npmjs.com/package/@velve/auth). Your users stay in your own database. |
 | **[velve-waitlist](https://github.com/velve-dev/velve-waitlist)** | The page at [velve.dev](https://velve.dev). Double opt-in, no cookies, no database. Small, but it already follows the same rules as everything else. |
+| **velve-spec** · coming soon | The specification of Velve: its architecture, its threat model and every requirement the code has to meet, written as a book you can read. We're writing it now and will publish it here soon. |
 
 ## What's underneath
 

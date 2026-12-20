@@ -7,7 +7,6 @@
 # Velve
 
 </div>
----
 
 Velve was meant to be a European deployment platform for apps, databases and storage, running on Caprock, our own microkernel.
 
